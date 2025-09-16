@@ -12,3 +12,5 @@ git remote add origin https://github.com/jinkos/ifa-api.git
 mkdir infra && cd infra && git init
 gh repo create yourorg/infra --public --source=. --remote=origin --push
 cd ..
+
+helloy
